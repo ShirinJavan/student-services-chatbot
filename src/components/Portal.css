@@ -18,6 +18,16 @@
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 2rem;
+  position: relative;
+}
+
+.student-id {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  font-weight: 500;
+  opacity: 0.9;
 }
 
 .portal-header h1 {

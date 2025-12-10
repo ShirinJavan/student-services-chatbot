@@ -7,6 +7,7 @@ const Portal = ({ onLogout, user }) => {
       <header className="portal-header">
         <div className="header-content">
           <h1>Student Portal Dashboard</h1>
+          <div className="student-id">Student ID: 101582508</div>
           <button onClick={onLogout} className="logout-button">
             Logout
           </button>
