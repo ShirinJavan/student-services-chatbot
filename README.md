@@ -1,6 +1,6 @@
 # AI-Powered Chatbot for Student Services
 
-A React-based frontend application for my Final Year Project that provides an AI-powered chatbot interface for student services. The application uses **AWS Amplify, Amazon Cognito, Amazon Lex V2, AWS Lambda, and DynamoDB** to deliver a fully functional, production-ready student services assistant.
+A React-based frontend application for my Final Year Project that provides an AI-powered chatbot interface for student services. The application uses **AWS Amplify, Amazon Cognito, Amazon Lex V2, AWS Lambda, DynamoDB and Amazon Bedrock Knowledge Bases** to deliver a fully functional, production-ready student services assistant.
 
 ## ✨ Features
 
@@ -89,6 +89,11 @@ A React-based frontend application for my Final Year Project that provides an AI
 - **Students Table** - Student profiles (PK: student_id, GSI: email-index)
 - **Courses Table** - Available courses (PK: course_id)
 - **Registrations Table** - Student enrollments (PK: registration_id, GSI: student-index, course-index)
+
+**Amazon Bedrock Knowledge Base:**
+
+- Knowledge source for general student-services questions
+- Powers the QnAIntent with retrieval-augmented generation (RAG)
 
 ## 🚀 Installation & Setup
 
@@ -354,7 +359,7 @@ This project is for educational purposes as part of a Final Year Project.
 
 ## 🙏 Acknowledgments
 
-Built with AWS services including Amplify, Cognito, Lex V2, Lambda, and DynamoDB.
+Built with AWS services including Amplify, Cognito, Lex V2, Lambda, DynamoDB and Amazon Bedrock..
 
 ---
 
