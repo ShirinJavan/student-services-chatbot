@@ -68,9 +68,9 @@ A React-based frontend application for my Final Year Project that provides an AI
    - Handles unrecognized inputs
    - Built-in intent
 
-9. **QnAIntent** (Configured, awaiting Bedrock integration)
+9. **QnAIntent** (Amazon Bedrock Knowledge Base)
    - General questions about programs
-   - Future: AI-powered knowledge base
+   - AI-powered knowledge base
 
 ### 💾 AWS Backend Architecture
 
